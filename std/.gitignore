@@ -1,0 +1,7 @@
+.cg-build-wheels/
+__pycache__/
+*.pyc
+*.pyo
+*.bak*
+*.old
+*.log

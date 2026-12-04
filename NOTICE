@@ -1,0 +1,8 @@
+Vosk STT
+Copyright 2026 Chai
+
+This product includes software developed by Alpha Cephei Inc.
+- Vosk (https://alphacephei.com/vosk/)
+- vosk-api (https://github.com/alphacep/vosk-api)
+
+Licensed under the Apache License, Version 2.0.

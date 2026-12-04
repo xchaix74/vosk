@@ -1,0 +1,35 @@
+# Models (dikongsi, tidak di-push)
+models/
+
+# Build artifacts
+.cg-build-wheels/
+*.whl
+*.tar.gz
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+
+# Backup / lama
+*.bak*
+*.old
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Local
+*.log
